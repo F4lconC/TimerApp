@@ -3,7 +3,7 @@ from PyQt5.QtWidgets import QApplication, QMainWindow, QPushButton, QVBoxLayout,
 from PyQt5.QtCore import pyqtSignal, Qt
 from PyQt5.QtGui import QPixmap, QIcon
 from globalVariables import *
-from CircleButton import CircleButton
+from CustomViews.CircleButton import CircleButton
 from os import path
 
 class MainFrameView(QWidget):
@@ -88,7 +88,7 @@ class MainFrameView(QWidget):
         
         
         self.startButton = CircleButton()
-        pixmap = QPixmap("/home/yusuf/Desktop/timerApp/" + path.join("icons", "play.svg"))
+        pixmap = QPixmap(path.join(".", path.join("icons", "play.svg")))
         icon = QIcon(pixmap)
         self.startButton.setIcon(icon)
         self.startButton.setIconSize(pixmap.size())
@@ -96,7 +96,7 @@ class MainFrameView(QWidget):
         
         self.endButton = CircleButton()
         
-        pixmap = QPixmap("/home/yusuf/Desktop/timerApp/" + path.join("icons", "stop.svg"))
+        pixmap = QPixmap(path.join(".", path.join("icons", "stop.svg")))
         icon = QIcon(pixmap)
         self.endButton.setIcon(icon)
         self.endButton.setIconSize(pixmap.size())
@@ -106,7 +106,7 @@ class MainFrameView(QWidget):
         self.pauseButton = CircleButton()
         self.pauseButton.setEnabled(False)
         
-        pixmap = QPixmap("/home/yusuf/Desktop/timerApp/" + path.join("icons", "pause.svg"))
+        pixmap = QPixmap(path.join(".", path.join("icons", "pause.svg")))
         icon = QIcon(pixmap)
         self.pauseButton.setIcon(icon)
         self.pauseButton.setIconSize(pixmap.size())

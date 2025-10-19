@@ -28,7 +28,7 @@ class MainFrameModel:
         
     def getTotalWorkOnToday(self):
         today = datetime.now().strftime("%d/%m/%y")
-        con = sqlite3.connect("/home/yusuf/Desktop/timerApp/database.db")
+        con = sqlite3.connect("./database.db")
         cursor = con.cursor()
         cursor.execute(f"""
             SELECT SUM(sessionLength) from Sessions
