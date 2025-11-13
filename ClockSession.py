@@ -12,7 +12,7 @@ class ClockSession:
         self.title = None
         self.description = None
         
-        self.con = sqlite3.connect("../database.db")
+        self.con = sqlite3.connect("./database.db")
         self.cursor = self.con.cursor()
     
     def setDate(self, date):
